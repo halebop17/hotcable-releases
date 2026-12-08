@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="128" alt="HotCable icon"></p>
+
 # HotCable
 
 Downloads and update feed for **HotCable**, a macOS menu bar app that tells you what a USB-C cable and charger can actually do.
