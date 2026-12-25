@@ -1,6 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>HotCable</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Fri, 25 Dec 2026 18:09:29 +0700</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[First release.
+
+- A card for every USB-C port shows what the cable, charger and device on it really do: data speed, power, and which part holds it back.
+- Reads the cable's e-marker chip and tells you when something in it doesn't add up.
+- Your MacBook's live charging watts on the port card and in the menu bar.
+- Saved cables, a drive speed test, port names, notifications, two widgets and the `hotcable` command for Terminal.
+- One free Charger Test, which grades a charger from A to D on how steadily it delivers.
+- HotCable Pro, 8 USD once for 2 Macs: unlimited Charger Tests, the Power screen, negotiation, port details, displays, cable and charging history, sync between your Macs, Shortcuts and automations.
+
+Open the DMG and drag HotCable to Applications. Requires a Mac with Apple silicon and macOS 14 or later.
+]]></description>
+            <enclosure url="https://github.com/halebop17/hotcable-releases/releases/download/v1.0.0/HotCable-1.0.0.zip" length="23727644" type="application/octet-stream" sparkle:edSignature="T0vIwVq1B1PiwTqllde/jkfxbd9Oegsl/NbgRa5MkTtiUpRnpKjcNtb4JZBJR0XOwN+2fudKEobOodrW8SbBBA=="/>
+        </item>
     </channel>
 </rss>
